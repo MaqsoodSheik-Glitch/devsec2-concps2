@@ -1,8 +1,11 @@
 DevSecOps Fundamentals:
 Plan – Define the requirements and objectives of the product, with the greatest focus on the
 contents of the next release or version.
- Develop – Create the elements of the product based upon the requirements and objectives
+Develop – Create the elements of the product based upon the requirements and objectives
 identified in the Plan phase.
 Build – Compile and/or integrate the new elements with any existing elements of the
 product.
- Test – Verify that the new elements meet requirements and objectives.
+Test – Verify that the new elements meet requirements and objectives.
+Release – Package the product and create required documentation.
+Deliver – Make the product available to the operational environment.
+Deploy – Install and/or configure the product within the operational environment.
