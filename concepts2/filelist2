@@ -9,3 +9,7 @@ Test – Verify that the new elements meet requirements and objectives.
 Release – Package the product and create required documentation.
 Deliver – Make the product available to the operational environment.
 Deploy – Install and/or configure the product within the operational environment.
+Operate – Use the product in the operational environment.
+Monitor – Observe, measure, and monitor the product as it is used.
+Feedback – Transmit observed behavior and desired changes for consideration in the next
+iteration of the software product.
