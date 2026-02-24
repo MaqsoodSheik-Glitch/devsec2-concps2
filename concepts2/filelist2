@@ -3,3 +3,6 @@ Plan – Define the requirements and objectives of the product, with the greates
 contents of the next release or version.
  Develop – Create the elements of the product based upon the requirements and objectives
 identified in the Plan phase.
+Build – Compile and/or integrate the new elements with any existing elements of the
+product.
+ Test – Verify that the new elements meet requirements and objectives.
